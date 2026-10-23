@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+.DS_Store
+.externalNativeBuild
+.cxx
+
+# Pastas de compilação
+build/
+*/build/
+
+# Ficheiros do Android Studio / IntelliJ
+.idea/
+
+# Pacotes e binários gerados
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Logs e relatórios de captura
+captures/
+*.log
+
+# Ficheiros de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini

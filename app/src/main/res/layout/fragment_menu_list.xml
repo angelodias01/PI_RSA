@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnContact"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="@string/telefone"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#D3D3D3"
+        android:letterSpacing="-0.02"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_call"
+        android:drawablePadding="8dp" />
+
+    <Button
+        android:id="@+id/btnMessage"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="@string/mensagens"
+        android:letterSpacing="-0.02"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#D3D3D3"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_message"
+        android:drawablePadding="8dp" />
+
+    <Button
+        android:id="@+id/btnGallery"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="@string/galeria"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#D3D3D3"
+        android:letterSpacing="-0.02"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_gallery"
+        android:drawablePadding="8dp" />
+
+    <Button
+        android:id="@+id/btnCamera"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="@string/camara"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#D3D3D3"
+        android:letterSpacing="-0.02"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_camera"
+        android:drawablePadding="8dp" />
+
+    <Button
+        android:id="@+id/btnSOS"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="SOS"
+        android:backgroundTint="@android:color/holo_red_light"
+        android:textColor="@android:color/white"
+        android:textSize="48sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnSetting"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:letterSpacing="-0.02"
+        android:text="@string/definicoes"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#D3D3D3"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_setting"
+        android:drawablePadding="8dp" />
+
+</LinearLayout>

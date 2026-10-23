@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/dialog_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tem_certeza_de_que_deseja_excluir"
+        android:textSize="32sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="24dp"
+        android:textAlignment="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btn_confirm"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="@string/sim"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:layout_marginEnd="12dp"
+            android:backgroundTint="@android:color/holo_green_light"
+            android:contentDescription="@string/sim" />
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="@string/nao"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:layout_marginStart="12dp"
+            android:backgroundTint="@android:color/holo_red_light"
+            android:contentDescription="@string/nao" />
+    </LinearLayout>
+</LinearLayout>

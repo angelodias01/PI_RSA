@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/menuFragment">
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.example.pi_rsa.MenuFragment"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" >
+        <action
+            android:id="@+id/action_menuFragment_to_contactFragment"
+            app:destination="@id/contactFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_messageListFragment"
+            app:destination="@id/messageListFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_SOSFragment"
+            app:destination="@id/SOSFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_galleryFragment"
+            app:destination="@id/galleryFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.example.pi_rsa.contact.ContactFragment"
+        android:label="ContactFragment" >
+        <action
+            android:id="@+id/action_contactFragment_to_contactAddFragment"
+            app:destination="@id/contactAddFragment" />
+        <action
+            android:id="@+id/action_contactFragment_to_contactDetailsFragment"
+            app:destination="@id/contactDetailsFragment" />
+        <action
+            android:id="@+id/action_contactFragment_to_contactEditFragment"
+            app:destination="@id/contactEditFragment" />
+        <action
+            android:id="@+id/action_contactFragment_to_dialFragment"
+            app:destination="@id/dialFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/contactAddFragment"
+        android:name="com.example.pi_rsa.contact.ContactAddFragment"
+        android:label="fragment_contact_add"
+        tools:layout="@layout/fragment_contact_add" >
+        <action
+            android:id="@+id/action_contactAddFragment_to_contactDetailsFragment"
+            app:destination="@id/contactDetailsFragment" />
+        <action
+            android:id="@+id/action_contactAddFragment_to_galleryFragment"
+            app:destination="@id/galleryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactDetailsFragment"
+        android:name="com.example.pi_rsa.contact.ContactDetailsFragment"
+        android:label="fragment_contact_details"
+        tools:layout="@layout/fragment_contact_details">
+
+        <argument
+            android:name="contactId"
+            app:argType="string"/>
+
+        <action
+            android:id="@+id/action_contactDetailsFragment_to_contactEditFragment"
+            app:destination="@id/contactEditFragment">
+            <argument
+                android:name="contactId"
+                app:argType="string" />
+        </action>
+
+        <action
+            android:id="@+id/action_contactDetailsFragment_to_messageChatFragment"
+            app:destination="@id/messageChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactEditFragment"
+        android:name="com.example.pi_rsa.contact.ContactEditFragment"
+        android:label="fragment_contact_edit"
+        tools:layout="@layout/fragment_contact_edit">
+
+        <argument
+            android:name="contactId"
+            app:argType="string"
+            android:defaultValue=""/>
+        <action
+            android:id="@+id/action_contactEditFragment_to_galleryFragment"
+            app:destination="@id/galleryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dialFragment"
+        android:name="com.example.pi_rsa.dial.DialFragment"
+        android:label="DialFragment" />
+    <fragment
+        android:id="@+id/messageChatFragment"
+        android:name="com.example.pi_rsa.message.MessageChatFragment"
+        android:label="fragment_message_chat"
+        tools:layout="@layout/fragment_message_chat">
+
+        <argument
+            android:name="contactName"
+            app:argType="string" />
+        <argument
+            android:name="phoneNumber"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/messageListFragment"
+        android:name="com.example.pi_rsa.message.MessageListFragment"
+        android:label="MessageListFragment" >
+        <action
+            android:id="@+id/action_messageListFragment_to_messageChatFragment"
+            app:destination="@id/messageChatFragment">
+            <argument
+                android:name="contactName"
+                app:argType="string" />
+            <argument
+                android:name="phoneNumber"
+                app:argType="string"/>
+        </action>
+        <action
+            android:id="@+id/action_messageListFragment_to_messageCreateFragment"
+            app:destination="@id/messageCreateFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/messageCreateFragment"
+        android:name="com.example.pi_rsa.message.MessageCreateFragment"
+        android:label="@string/escolher_contacto"
+        tools:layout="@layout/fragment_message_create">
+        <action
+            android:id="@+id/action_messageCreateFragment_to_messageChatFragment"
+            app:destination="@id/messageChatFragment">
+            <argument
+                android:name="contactName"
+                app:argType="string"/>
+            <argument
+                android:name="phoneNumber"
+                app:argType="string"/>
+        </action>
+    </fragment>
+    <fragment
+        android:id="@+id/SOSFragment"
+        android:name="com.example.pi_rsa.sos.SOSFragment"
+        android:label="SOSFragment" />
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.example.pi_rsa.camera.CameraFragment"
+        android:label="CameraFragment" >
+        <action
+            android:id="@+id/action_cameraFragment_to_galleryFragment"
+            app:destination="@id/galleryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="com.example.pi_rsa.gallery.GalleryFragment"
+        android:label="GalleryFragment" >
+        <action
+            android:id="@+id/action_galleryFragment_to_photoAlbumFragment"
+            app:destination="@id/photoAlbumFragment" >
+            <argument
+                android:name="albumId"
+                app:argType="string" />
+        </action>
+        <action
+            android:id="@+id/action_galleryFragment_to_contactAddFragment"
+            app:destination="@id/contactAddFragment" />
+        <action
+            android:id="@+id/action_galleryFragment_to_contactEditFragment"
+            app:destination="@id/contactEditFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/photoAlbumFragment"
+        android:name="com.example.pi_rsa.gallery.PhotoAlbumFragment"
+        android:label="PhotoAlbumFragment">
+        <argument
+            android:name="albumId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_photoAlbumFragment_to_watchPhotoFragment"
+            app:destination="@id/watchPhotoFragment" />
+        <action
+            android:id="@+id/action_photoAlbumFragment_to_galleryFragment"
+            app:destination="@id/galleryFragment" />
+        <action
+            android:id="@+id/action_photoAlbumFragment_to_contactAddFragment"
+            app:destination="@id/contactAddFragment" />
+        <action
+            android:id="@+id/action_photoAlbumFragment_to_contactEditFragment"
+            app:destination="@id/contactEditFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/watchPhotoFragment"
+        android:name="com.example.pi_rsa.gallery.WatchPhotoFragment"
+        android:label="Watch Photo">
+        <argument
+            android:name="photoPath"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.pi_rsa.settings.SettingsFragment"
+        android:label="SettingsFragment" >
+        <action
+            android:id="@+id/action_settingsFragment_to_menuDisplayFragment"
+            app:destination="@id/menuDisplayFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_sosContactsFragment"
+            app:destination="@id/sosContactsFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_languageFragment"
+            app:destination="@id/languageFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_sosMessageFragment"
+            app:destination="@id/sosMessageFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_pinFragment"
+            app:destination="@id/pinFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.example.pi_rsa.settings.LanguageFragment"
+        android:label="LanguageFragment" />
+    <fragment
+        android:id="@+id/menuDisplayFragment"
+        android:name="com.example.pi_rsa.settings.MenuDisplayFragment"
+        android:label="MenuDisplayFragment" />
+    <fragment
+        android:id="@+id/pinFragment"
+        android:name="com.example.pi_rsa.settings.PinFragment"
+        android:label="PinFragment" />
+    <fragment
+        android:id="@+id/sosContactsFragment"
+        android:name="com.example.pi_rsa.settings.SosContactsFragment"
+        android:label="SosContactsFragment" >
+        <action
+            android:id="@+id/action_sosContactsFragment_to_sosContactsListFragment"
+            app:destination="@id/sosContactsListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/sosMessageFragment"
+        android:name="com.example.pi_rsa.settings.SosMessageFragment"
+        android:label="SosMessageFragment" />
+    <fragment
+        android:id="@+id/sosContactsListFragment"
+        android:name="com.example.pi_rsa.settings.SosContactsListFragment"
+        android:label="fragment_sos_contacts_list"
+        tools:layout="@layout/fragment_sos_contacts_list" />
+</navigation>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Título e botão voltar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/voltar"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@android:color/black" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="@string/escolha_o_pin"
+            android:textColor="@color/black"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_gravity="center_vertical"
+        android:layout_marginTop="36dp">
+        <!-- Campo de entrada do PIN -->
+        <EditText
+            android:id="@+id/pinInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/edit_text"
+            android:gravity="center"
+            android:hint="@string/digite_um_pin_de_4_d_gitos"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="12dp"
+            android:textSize="24sp" />
+
+        <!-- Botão de salvar PIN -->
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/guardar"
+            android:textSize="20sp"
+            android:padding="8dp"
+            android:backgroundTint="@android:color/holo_green_light"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="16dp" />
+        <Button
+            android:id="@+id/removePin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/remover_o_pin"
+            android:textSize="20sp"
+            android:padding="8dp"
+            android:backgroundTint="@android:color/holo_red_light"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+
+</LinearLayout>
