@@ -66,7 +66,7 @@ class GalleryViewModel(application: Application) : AndroidViewModel(application)
 
             val picturesDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES)
             picturesDir.listFiles()?.forEach { file ->
-                if (file.isDirectory) {
+                if (file.isDirectory && !file.name.startsWith(".")) {
                     val albumName = file.name
                     if (albumList.none { it.name == albumName }) {
                         albumList.add(Album(path = file.absolutePath, name = albumName))
