@@ -112,4 +112,6 @@
     <string name="tem_a_certeza_que_deseja_eliminar_este_contacto_de_sos">Tem a certeza de que pretende eliminar este contacto SOS?</string>
     <string name="contato_adicionado_com_sucesso">Contacto adicionado com sucesso!</string>
     <string name="sos_enviado">Mensagem SOS enviada</string>
+    <string name="confirme_o_pin">Confirme o PIN</string>
+    <string name="os_c_digos_pin_n_o_coincidem">Os códigos PIN não coincidem.</string>
 </resources>

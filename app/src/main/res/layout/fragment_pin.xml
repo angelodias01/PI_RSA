@@ -39,16 +39,31 @@
         android:orientation="vertical"
         android:layout_gravity="center_vertical"
         android:layout_marginTop="36dp">
+
         <!-- Campo de entrada do PIN -->
         <EditText
             android:id="@+id/pinInput"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
             android:background="@android:drawable/edit_text"
             android:gravity="center"
             android:hint="@string/digite_um_pin_de_4_d_gitos"
-            android:inputType="number"
+            android:inputType="numberPassword"
+            android:maxLength="4"
+            android:padding="12dp"
+            android:textSize="24sp" />
+
+        <!-- Campo de confirmação do PIN -->
+        <EditText
+            android:id="@+id/pinConfirmInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/edit_text"
+            android:gravity="center"
+            android:hint="@string/confirme_o_pin"
+            android:inputType="numberPassword"
             android:maxLength="4"
             android:padding="12dp"
             android:textSize="24sp" />
@@ -64,6 +79,7 @@
             android:backgroundTint="@android:color/holo_green_light"
             android:textColor="@android:color/black"
             android:layout_marginTop="16dp" />
+
         <Button
             android:id="@+id/removePin"
             android:layout_width="match_parent"
