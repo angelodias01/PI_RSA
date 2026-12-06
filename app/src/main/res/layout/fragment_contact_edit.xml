@@ -60,15 +60,33 @@
         android:padding="16dp"
         android:layout_marginBottom="16dp" />
 
-
-    <CheckBox
-        android:id="@+id/edit_contact_fav"
+    <!-- Fav Contact -->
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/marcar_como_favorito"
-        android:textSize="24sp"
-        android:padding="8dp"
-        android:layout_marginBottom="24dp" />
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:minHeight="64dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/marcar_como_favorito"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/edit_contact_fav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="1.5"
+            android:scaleY="1.5"
+            android:layout_marginEnd="16dp" />
+    </LinearLayout>
 
     <!-- Save and Cancel Buttons -->
     <LinearLayout
