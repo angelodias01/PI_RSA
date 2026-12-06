@@ -121,26 +121,33 @@
             android:visibility="gone"
             android:background="@android:color/darker_gray" />
 
-        <!-- Fav Contact Label -->
-        <TextView
-            android:id="@+id/label_fav"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/favorito"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="@android:color/black"
-            android:layout_marginBottom="4dp" />
-
         <!-- Fav Contact -->
-        <CheckBox
-            android:id="@+id/is_fav"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/favorito"
-            android:textSize="24sp"
-            android:padding="12dp"
-            android:layout_marginBottom="4dp" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/marcar_como_favorito"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/is_fav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scaleX="1.5"
+                android:scaleY="1.5"
+                android:layout_marginEnd="16dp" />
+        </LinearLayout>
 
         <!-- Buttons -->
         <LinearLayout

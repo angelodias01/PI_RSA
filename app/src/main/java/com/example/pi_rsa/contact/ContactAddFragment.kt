@@ -22,6 +22,7 @@ import com.example.pi_rsa.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import androidx.appcompat.widget.SwitchCompat
 
 /**
  * Fragment responsible for adding a new contact to the device's contact list.
@@ -30,7 +31,7 @@ class ContactAddFragment : Fragment() {
 
     private lateinit var nameEditText: EditText
     private lateinit var numberEditText: EditText
-    private lateinit var isFavoriteCheckBox: CheckBox
+    private lateinit var isFavoriteCheckBox: SwitchCompat
     private lateinit var saveButton: Button
     private lateinit var cancelButton: Button
     private lateinit var backButton: ImageButton

@@ -24,6 +24,7 @@ import com.example.pi_rsa.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import androidx.appcompat.widget.SwitchCompat
 
 /**
  * Fragment to edit contact details in the phone's contact list.
@@ -35,7 +36,8 @@ class ContactEditFragment : Fragment() {
 
     private lateinit var nameField: EditText
     private lateinit var numberField: EditText
-    private lateinit var isFavoriteCheckBox: CheckBox
+    private lateinit var isFavoriteCheckBox: SwitchCompat
+
     private lateinit var isSOSCheckBox: CheckBox
     private lateinit var photoPreview: ImageView
     private lateinit var saveButton: Button
